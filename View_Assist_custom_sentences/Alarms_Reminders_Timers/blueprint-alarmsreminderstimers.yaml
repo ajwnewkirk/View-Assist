@@ -31,9 +31,9 @@ blueprint:
 trigger:
   - platform: conversation
     command:
-      - set [a] timer for {when}
-      - set [a] {when} timer
-      - (set|start) [a|an] {name} timer for {when}      
+      - (set|start|give me) [a] timer for {when}
+      - (set|start|give me) [a] {when} timer
+      - (set|start|give me) [a|an] {name} timer for {when}     
     id: timer
   - platform: conversation
     command:
@@ -407,3 +407,4 @@ action:
               time: "{{ new_time }}"
           - set_conversation_response: ""
 mode: parallel
+
